@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Adivinhação</title>
+    <link rel="stylesheet" href="Estilos/styles.css">
+    <script src="JavaScript/script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section id="descricaoJogo">
+        <h1>Jogo da Adivinhação</h1>
+        <h3>Teste sua sorte!</h3>
+            <div id="explicacaoJogo">
+            <p>Seja bem-vindo(a) ao jogo da adivinhação!</p>
+            <p>O objetivo é simples, adivinhe o número que será gerado aleatóriamente (de 1 a 100) pelo robô e insira no campo de resposta!</p>
+            <p>Caso você adivinhe certo, PARABÉNS! você ganhou o jogo!</p>
+            <p>Caso erre, você terá até 10 tentativas para acertar, mas caso não consiga, você perde!</p>
+            <p id="comecarJogo">Vamos começar o desafio ?</p>
+            </div>
+        </section>
+        <section id="campoChute">
+            <label for="chute">
+            <b>Digite o seu chute:</b>
+            <input id="chute" type="number">
+            </label>
+            <button id="enviarChute">Chutar</button>
+        </section>
+        <section id="resultado">
+            <h3>- Resultado do chute -</h3>
+            <p id="resultadoChute"></p>
+            <p id="dicas"></p>
+            <p id="tentativasRestantes"></p>
+        </section>
+    </main>
+    <footer>
+        <h5>&copy; 2026 Matheus Oliveira - Todos os direitos reservados</h5>
+    </footer> 
+</body>
+</html>
